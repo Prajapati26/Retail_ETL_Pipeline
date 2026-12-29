@@ -1,0 +1,4 @@
+Pandas>=2.0
+SQLAlchemy>=2.0
+PyArrow>=14.0
+Matplotlib>=3.7

@@ -1,0 +1,2 @@
+StoreID,StoreName,City,Region,RejectionReasons
+1,Retail Store 1,Austin,Northeast,duplicate_primary_key

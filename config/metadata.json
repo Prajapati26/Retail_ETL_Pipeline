@@ -1,0 +1,44 @@
+{
+  "tables": [
+    {
+      "table_name": "orders",
+      "source_file": "orders.csv",
+      "load_type": "incremental",
+      "watermark_column": "ModifiedDate",
+      "primary_key": "OrderID",
+      "is_active": true,
+      "date_columns": ["OrderDate", "ModifiedDate"],
+      "unique_columns": ["OrderID"]
+    },
+    {
+      "table_name": "customers",
+      "source_file": "customers.csv",
+      "load_type": "full",
+      "watermark_column": "ModifiedDate",
+      "primary_key": "CustomerID",
+      "is_active": true,
+      "date_columns": ["RegistrationDate", "ModifiedDate"],
+      "unique_columns": ["CustomerID"]
+    },
+    {
+      "table_name": "products",
+      "source_file": "products.csv",
+      "load_type": "full",
+      "watermark_column": "ModifiedDate",
+      "primary_key": "ProductID",
+      "is_active": true,
+      "date_columns": ["ModifiedDate"],
+      "unique_columns": ["ProductID"]
+    },
+    {
+      "table_name": "stores",
+      "source_file": "stores.csv",
+      "load_type": "full",
+      "watermark_column": null,
+      "primary_key": "StoreID",
+      "is_active": true,
+      "date_columns": [],
+      "unique_columns": ["StoreID"]
+    }
+  ]
+}

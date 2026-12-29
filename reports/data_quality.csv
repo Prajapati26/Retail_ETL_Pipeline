@@ -1,0 +1,5 @@
+pipeline_run_id,table_name,total_records,valid_records,invalid_records,duplicate_records,null_records,rejection_reasons
+465d8a8d-7e9a-459c-906c-f297be2d9f89,orders,0,0,0,0,0,{}
+465d8a8d-7e9a-459c-906c-f297be2d9f89,customers,152,149,3,1,1,"{'invalid_email': 1, 'duplicate_primary_key': 1, 'null:CustomerName;null:RegistrationDate;invalid_email;invalid_date:RegistrationDate': 1}"
+465d8a8d-7e9a-459c-906c-f297be2d9f89,products,81,79,2,1,0,"{'invalid_unitprice': 1, 'duplicate_primary_key': 1}"
+465d8a8d-7e9a-459c-906c-f297be2d9f89,stores,21,20,1,1,0,{'duplicate_primary_key': 1}

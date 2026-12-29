@@ -1,0 +1,22 @@
+StoreID,StoreName,City,Region,_ingestion_timestamp,_source_filename
+1,Retail Store 1,Austin,Northeast,2026-12-28T18:15:10.797629,stores.csv
+2,Retail Store 2,Denver,Midwest,2026-12-28T18:15:10.797629,stores.csv
+3,Retail Store 3,Chicago,Midwest,2026-12-28T18:15:10.797629,stores.csv
+4,Retail Store 4,Miami,Northeast,2026-12-28T18:15:10.797629,stores.csv
+5,Retail Store 5,Boston,South,2026-12-28T18:15:10.797629,stores.csv
+6,Retail Store 6,Seattle,Northeast,2026-12-28T18:15:10.797629,stores.csv
+7,Retail Store 7,Chicago,South,2026-12-28T18:15:10.797629,stores.csv
+8,Retail Store 8,Chicago,Midwest,2026-12-28T18:15:10.797629,stores.csv
+9,Retail Store 9,Boston,West,2026-12-28T18:15:10.797629,stores.csv
+10,Retail Store 10,Chicago,Northeast,2026-12-28T18:15:10.797629,stores.csv
+11,Retail Store 11,Austin,Midwest,2026-12-28T18:15:10.797629,stores.csv
+12,Retail Store 12,Austin,Northeast,2026-12-28T18:15:10.797629,stores.csv
+13,Retail Store 13,Boston,Northeast,2026-12-28T18:15:10.797629,stores.csv
+14,Retail Store 14,Boston,Northeast,2026-12-28T18:15:10.797629,stores.csv
+15,Retail Store 15,Denver,West,2026-12-28T18:15:10.797629,stores.csv
+16,Retail Store 16,Denver,South,2026-12-28T18:15:10.797629,stores.csv
+17,Retail Store 17,Seattle,South,2026-12-28T18:15:10.797629,stores.csv
+18,Retail Store 18,Miami,Midwest,2026-12-28T18:15:10.797629,stores.csv
+19,Retail Store 19,Chicago,South,2026-12-28T18:15:10.797629,stores.csv
+20,Retail Store 20,Miami,Midwest,2026-12-28T18:15:10.797629,stores.csv
+1,Retail Store 1,Austin,Northeast,2026-12-28T18:15:10.797629,stores.csv
